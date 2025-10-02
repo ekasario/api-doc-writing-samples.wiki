@@ -63,6 +63,11 @@ response code `200: OK`
     }
 }`
 
+## Tipe Parameters:
+Jelaskan secara singkat apa fungsi parameter ini dan kapan perlu dipakai.
+Mandatory→ parameter wajib diisi agar request berhasil.
+Optional → boleh dikosongkan atau diabaikan.
+
 
 
 
