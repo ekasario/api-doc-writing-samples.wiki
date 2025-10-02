@@ -24,4 +24,42 @@ Welcome to the api-doc-writing-samples wiki!
 > Jelaskan apa yang dilakukan fitur ini, kapan digunakan, dan endpoint-nya.
 `Operasi: GET`
 `Endpoint: /v1/balance`
+response code `200: OK`
+
+{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "myr",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "myr",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "refund_and_dispute_prefunding": {
+        "available": [
+            {
+                "amount": 0,
+                "currency": "myr"
+            }
+        ],
+        "pending": [
+            {
+                "amount": 0,
+                "currency": "myr"
+            }
+        ]
+    }
+}
 
