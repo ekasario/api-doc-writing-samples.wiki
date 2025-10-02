@@ -22,4 +22,6 @@ Welcome to the api-doc-writing-samples wiki!
 ## Fungsionalitas Inti (Pilih 1 dulu)
 > Mulai dari satu fitur—contoh: Retrieve Balance.
 > Jelaskan apa yang dilakukan fitur ini, kapan digunakan, dan endpoint-nya.
+`Operasi: GET`
+`Endpoint: /v1/balance`
 
