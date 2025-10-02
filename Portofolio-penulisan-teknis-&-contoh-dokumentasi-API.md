@@ -26,7 +26,7 @@ Welcome to the api-doc-writing-samples wiki!
 `Endpoint: /v1/balance`
 response code `200: OK`
 
-{
+`{
     "object": "balance",
     "available": [
         {
@@ -61,7 +61,7 @@ response code `200: OK`
             }
         ]
     }
-}
+}`
 
 
 
